@@ -2,7 +2,6 @@ engineStrict: true
 
 # Packages allowed to run install scripts (pnpm blocks them by default).
 allowBuilds:
-  esbuild: true
   sharp: true
 
 # Vite+ ships its own Vite core; alias it so Astro and vite-plus share one copy.
