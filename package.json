@@ -17,7 +17,7 @@
     "@astrojs/check": "0.9.12",
     "@astrojs/compiler-rs": "0.5.3",
     "@astrojs/sitemap": "3.7.7",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "astro": "7.4.14",
     "typescript": "^6.0.3",
     "vite-plus": "catalog:"
@@ -25,5 +25,5 @@
   "engines": {
     "node": ">=26.13.0"
   },
-  "packageManager": "pnpm@12.25.1"
+  "packageManager": "pnpm@12.26.0"
 }
