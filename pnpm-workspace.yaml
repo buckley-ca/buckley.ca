@@ -42,4 +42,4 @@ minimumReleaseAgeExclude:
   - "@astrojs/vite-plugin-astro@0.1.4"
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
-  vite-plus: 1.8.0
+  vite-plus: 1.9.0
