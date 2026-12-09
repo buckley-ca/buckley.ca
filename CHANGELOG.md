@@ -8,6 +8,12 @@ merge to `main`; versions mark notable milestones and are tagged `vX.Y.Z`.
 
 ## [Unreleased]
 
+### Added
+
+- `Content-Signal` line in `robots.txt` (search and AI answers allowed, AI training not)
+- `Link` header on the home page pointing agents at `llms.txt` and the sitemap
+- `SECURITY.md` pointing to GitHub private vulnerability reporting
+
 ### Changed
 
 - Require Node 26.13.0 or newer and pin development and CI to 26.13.0

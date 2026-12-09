@@ -103,6 +103,20 @@ test("llms.txt is served and describes the site", async ({ request }) => {
   expect(body).toContain("https://buckley.ca/contact");
 });
 
+test("robots.txt allows crawling and states content signals", async ({ request }) => {
+  const body = await (await request.get("/robots.txt")).text();
+  expect(body).toContain("Allow: /");
+  expect(body).toMatch(/^Content-Signal: .*search=yes/m);
+  expect(body).toContain("Sitemap: https://buckley.ca/sitemap.xml");
+});
+
+// The home page's Link header tells agents where llms.txt and the sitemap are.
+test("home page Link header points at llms.txt and the sitemap", () => {
+  const link = parseHeaders()["/"]["Link"];
+  expect(link).toContain("</llms.txt>");
+  expect(link).toContain("</sitemap.xml>");
+});
+
 // --- Security headers (public/_headers) ---
 
 // Parse public/_headers into { "<path pattern>": { header: value } }.

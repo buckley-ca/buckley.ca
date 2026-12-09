@@ -25,6 +25,9 @@
 # background) and Cross-Origin-Resource-Policy (would stop other sites
 # embedding /og.png as a social card).
 #
+# Link (home page only): points agents and crawlers at the machine-readable
+# descriptions of the site (RFC 8288), so they find them without guessing URLs.
+#
 # Caching: HTML uses Cloudflare's default (revalidate every visit) so deploys
 # go live at once. favicon.png and og.png keep their URLs when replaced, so
 # they get one week rather than one year.
@@ -38,6 +41,9 @@
   Strict-Transport-Security: max-age=15768000; includeSubDomains; preload
   Cross-Origin-Opener-Policy: same-origin
   X-Permitted-Cross-Domain-Policies: none
+
+/
+  Link: </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"
 
 /favicon.png
   Cache-Control: public, max-age=604800
