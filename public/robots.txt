@@ -1,4 +1,9 @@
+# Content-Signal states how this site's content may be used by automated
+# agents (https://contentsignals.org): search = search indexing, ai-input =
+# using a page to answer a question (e.g. AI search), ai-train = training
+# AI models. Crawlers that don't understand the line simply ignore it.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://buckley.ca/sitemap.xml
