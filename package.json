@@ -17,7 +17,7 @@
     "@astrojs/check": "0.9.12",
     "@astrojs/compiler-rs": "0.6.0",
     "@astrojs/sitemap": "3.7.7",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "astro": "7.4.14",
     "typescript": "^6.0.3",
     "vite-plus": "catalog:"
