@@ -11,6 +11,7 @@ merge to `main`; versions mark notable milestones and are tagged `vX.Y.Z`.
 ### Changed
 
 - Require Node 26.13.0 or newer and pin development and CI to 26.13.0
+- Dependencies: Vite+ 1.11.1
 
 ## [1.2.0] - 2026-10-23
 
