@@ -7,6 +7,9 @@ allowBuilds:
 # Vite+ ships its own Vite core; alias it so Astro and vite-plus share one copy.
 overrides:
   vite@*: "catalog:"
+  # Patched releases; svgo 4.1.0 pins vulnerable majors.
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
 
 minimumReleaseAgeExclude:
   - astro@7.4.5 || 7.4.7 || 7.4.14
