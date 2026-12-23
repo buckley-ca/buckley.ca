@@ -146,9 +146,9 @@ test("security headers carry the expected hardening", () => {
   expect(siteHeaders["Referrer-Policy"]).toBe("strict-origin-when-cross-origin");
   expect(siteHeaders["Cross-Origin-Opener-Policy"]).toBe("same-origin");
 
-  // At least six months, matching Cloudflare's dashboard HSTS setting.
+  // At least 180 days, matching Cloudflare's dashboard HSTS setting.
   const hsts = siteHeaders["Strict-Transport-Security"];
-  expect(Number(hsts.match(/max-age=(\d+)/)[1])).toBeGreaterThanOrEqual(15768000);
+  expect(Number(hsts.match(/max-age=(\d+)/)[1])).toBeGreaterThanOrEqual(15552000);
   expect(hsts).toMatch(/includeSubDomains/);
   expect(hsts).toMatch(/preload/);
 

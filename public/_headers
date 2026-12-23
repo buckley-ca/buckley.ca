@@ -17,7 +17,7 @@
 #
 # Strict-Transport-Security: Cloudflare's dashboard HSTS setting (SSL/TLS ->
 # Edge Certificates) overrides this value at the edge, so keep the two equal
-# (currently six months). includeSubDomains covers every *.buckley.ca host.
+# (currently 180 days). includeSubDomains covers every *.buckley.ca host.
 # `preload` only advertises eligibility; the preload list needs max-age of at
 # least one year.
 #
@@ -38,7 +38,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: accelerometer=(), autoplay=(), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
-  Strict-Transport-Security: max-age=15768000; includeSubDomains; preload
+  Strict-Transport-Security: max-age=15552000; includeSubDomains; preload
   Cross-Origin-Opener-Policy: same-origin
   X-Permitted-Cross-Domain-Policies: none
 
