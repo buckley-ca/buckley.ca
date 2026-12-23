@@ -19,6 +19,7 @@ merge to `main`; versions mark notable milestones and are tagged `vX.Y.Z`.
 - Require Node 26.13.0 or newer and pin development and CI to 26.13.0
 - Dependencies: Vite+ 1.11.1, Astro 7.5.3
 - Override svgo's `css-select` and `css-what` to patched releases (Dependabot alerts 94 and 95)
+- HSTS `max-age` lowered to 180 days to match Cloudflare's dashboard setting
 
 ## [1.2.0] - 2026-10-23
 
