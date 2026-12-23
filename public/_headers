@@ -43,7 +43,7 @@
   X-Permitted-Cross-Domain-Policies: none
 
 /
-  Link: </llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"
+  Link: </llms.txt>; rel="describedby", </sitemap.xml>; rel="sitemap"; type="application/xml"
 
 /favicon.png
   Cache-Control: public, max-age=604800

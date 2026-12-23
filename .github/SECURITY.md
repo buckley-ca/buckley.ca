@@ -4,7 +4,7 @@
 
 Please report security issues privately through GitHub's
 [private vulnerability reporting](https://github.com/buckley-ca/buckley.ca/security/advisories/new)
-rather than opening a public issue. You should get a reply within a few days.
+rather than opening a public issue.
 
 ## Scope
 

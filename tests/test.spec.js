@@ -106,7 +106,7 @@ test("llms.txt is served and describes the site", async ({ request }) => {
 test("robots.txt allows crawling and states content signals", async ({ request }) => {
   const body = await (await request.get("/robots.txt")).text();
   expect(body).toContain("Allow: /");
-  expect(body).toMatch(/^Content-Signal: .*search=yes/m);
+  expect(body).toMatch(/^Content-Signal: search=yes, ai-input=yes, ai-train=no$/m);
   expect(body).toContain("Sitemap: https://buckley.ca/sitemap.xml");
 });
 
