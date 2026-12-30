@@ -1,10 +1,16 @@
 # https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 version: 2
 updates:
+  # Minor and patch updates arrive monthly in one pull request. Major updates
+  # stay separate, so one that breaks the build can't hold up the rest.
+  # Security updates don't wait for this schedule.
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    groups:
+      npm-minor-and-patch:
+        update-types: ["minor", "patch"]
 
   # Workflow actions are pinned to commit SHAs, since a tag like @v7 can be
   # moved to different code but a commit can't. Dependabot updates the SHA
@@ -12,4 +18,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns: ["*"]
