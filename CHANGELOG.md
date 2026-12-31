@@ -20,6 +20,10 @@ merge to `main`; versions mark notable milestones and are tagged `vX.Y.Z`.
 - Dependencies: Vite+ 1.11.1, Astro 7.5.3
 - Override svgo's `css-select` and `css-what` to patched releases (Dependabot alerts 94 and 95)
 - HSTS `max-age` lowered to 180 days to match Cloudflare's dashboard setting
+- CI runs on pull requests only, skips Markdown-only changes, and no longer runs the Playwright
+  suite (run it locally); every workflow has a timeout and cancels outdated runs
+- Lighthouse runs on demand only, without the weekly schedule
+- Dependabot checks monthly and groups updates
 
 ## [1.2.0] - 2026-10-23
 

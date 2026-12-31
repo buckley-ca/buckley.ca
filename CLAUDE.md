@@ -12,6 +12,8 @@ adapter). See [README.md](README.md) for the full script list.
 - `vp run dev` · `vp run build` (→ `dist/`) · `vp run preview`.
 - Before calling a change done: `vp check` (Oxfmt + Oxlint + TS), `vp run check` (astro check),
   `vp run test` (Playwright), `vp run lint` (runs `vp check`, including Astro formatting).
+- CI runs on pull requests only and skips the Playwright suite, so run it locally before pushing,
+  including on Dependabot branches before they merge.
 - `vp test` is Vitest, not Playwright — `tests/` is excluded in `vite.config.ts`, so it reports no
   tests. Never use it to validate the e2e suite.
 - Astro 7 detaches `astro preview` when it detects an AI agent (`AI_AGENT`, `CLAUDECODE`), so
